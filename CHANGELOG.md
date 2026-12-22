@@ -2,6 +2,25 @@
 
 English | [简体中文](CHANGELOG_ZH-CN.md)
 
+## [1.2.1] - 2026-12-22
+
+Build `12222343`.
+
+### Added
+
+- Device support extended to iOS 26.0 – 27.4 beta.
+- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.
+
+### Changed
+
+- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),
+  using an ordinary signed App Group — no private entitlements required.
+
+### Fixed
+
+- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.
+- Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.
+
 ## [1.1.1] - 2026-11-14
 
 Build `11140102`.

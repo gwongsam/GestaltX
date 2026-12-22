@@ -10,6 +10,12 @@
             "state" : "new",
             "value" : "GestaltX"
           }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başlatma görsellerini fotoğraf kitaplığınıza kaydeder."
+          }
         }
       }
     },
