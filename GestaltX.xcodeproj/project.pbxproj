@@ -456,7 +456,7 @@
 				CODE_SIGN_ENTITLEMENTS = GestaltX/GestaltX.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 12230121;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = L49432Y3S2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Configuration/App-Info.plist";
@@ -477,7 +477,7 @@
 					"$(inherited)",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.huami.gestultx;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gwongsam.gestultx;
 				PRODUCT_NAME = GestaltX;
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -505,7 +505,7 @@
 				CODE_SIGN_ENTITLEMENTS = GestaltX/GestaltX.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 12230121;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = L49432Y3S2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Configuration/App-Info.plist";
@@ -526,7 +526,7 @@
 					"$(inherited)",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.huami.gestultx;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gwongsam.gestultx;
 				PRODUCT_NAME = GestaltX;
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -553,7 +553,7 @@
 				CODE_SIGN_ENTITLEMENTS = ShareExtension/GestaltXShare.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 12230121;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = L49432Y3S2;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = ShareExtension/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
@@ -563,7 +563,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.2.4;
-				PRODUCT_BUNDLE_IDENTIFIER = com.huami.gestultx.ShareExtension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gwongsam.gestultx.ShareExtension;
 				PRODUCT_NAME = GestaltXShare;
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
@@ -586,7 +586,7 @@
 				CODE_SIGN_ENTITLEMENTS = ShareExtension/GestaltXShare.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 12230121;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = L49432Y3S2;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = ShareExtension/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
@@ -596,7 +596,7 @@
 					"@executable_path/../../Frameworks",
 				);
 				MARKETING_VERSION = 1.2.4;
-				PRODUCT_BUNDLE_IDENTIFIER = com.huami.gestultx.ShareExtension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gwongsam.gestultx.ShareExtension;
 				PRODUCT_NAME = GestaltXShare;
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
