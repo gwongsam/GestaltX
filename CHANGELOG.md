@@ -2,6 +2,24 @@
 
 English | [简体中文](CHANGELOG_ZH-CN.md)
 
+## [1.2.4] - 2026-12-23
+
+Build `12230121`.
+
+### Fixed
+
+- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.
+- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.
+- Removed the ineffective legacy fallback after iOS 27.3+ race failures.
+
+## [1.2.3] - 2026-12-23
+
+Build `12230022`.
+
+### Fixed
+
+- Fixed several LiveContainer issues.
+
 ## [1.2.1] - 2026-12-22
 
 Build `12222343`.
@@ -18,7 +36,7 @@ Build `12222343`.
 
 ### Fixed
 
-- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. Protected LiveContainer/App Group containers are now refused; use an extra unused App Group or install GestaltX standalone.
+- Fixed certificate and App Group data loss when GestaltX runs inside LiveContainer. On iOS 27.3 and later protected LiveContainer/App Group containers are refused (use an extra unused App Group or install GestaltX standalone); iOS 27.2 and earlier may use the legacy `Library/Caches`-only route.
 - Made MG cache container-root swaps crash-recoverable and removed the destructive verify-miss container orphaning path.
 
 ## [1.1.1] - 2026-11-14

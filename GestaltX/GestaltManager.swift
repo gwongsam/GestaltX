@@ -52,7 +52,7 @@ final class GestaltManager: ObservableObject {
             let handle = GXCustomizationAccess.acquirePath(target)
             if handle >= 0 { return handle }
             if handle == GXMGTokenError.protectedGroup.rawValue {
-                throw GestaltFailure("Blocked to protect LiveContainer's certificate and App Group data. Sign LiveContainer with an extra unused App Group, or install GestaltX standalone.")
+                throw GestaltFailure("Blocked on iOS 27.3 and later to protect LiveContainer's certificate and App Group data. Sign LiveContainer with an extra unused App Group, or install GestaltX standalone.")
             }
             throw GestaltFailure("MobileGestalt access was denied. Check the OS version, signing entitlements, and Session Log.")
             #endif
